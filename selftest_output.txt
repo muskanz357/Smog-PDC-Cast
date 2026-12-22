@@ -1,0 +1,8 @@
+[PASS] T0 time steps per tier = 1200/5232/15360/38400  
+[PASS] T1 mass conservation (no wind/decay/emission)  relative mass drift = 1.41e-16 (limit 1e-12)
+[PASS] T2 diffusion vs analytic Gaussian  centre value 18.7774 vs analytic 18.7970, rel error 1.04e-03 (limit 1e-2)
+[PASS] T3 upwind advection transports mass at wind speed  shift 10000.000 m vs u*t = 10000.000 m, rel error 1.69e-14 (limit 1e-9)
+[PASS] T4 tier S 48 h: finite and non-negative  min = 0.6232, max = 212.54 ug/m3
+[PASS] T5 determinism: two runs give identical output  hash 40e6f67a1024736e
+
+ALL SELF-TESTS PASSED (0 failed)

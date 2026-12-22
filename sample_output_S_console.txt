@@ -1,0 +1,10 @@
+SmogCast serial | tier S (120x120, dx=1000 m) | 16 members | 48 h | steps/h=25 dt=144.000 s | total steps=1200
+cell updates      : 2.765e+08
+time setup/input  : 0.0176 s
+time boundary     : 0.0061 s
+time stencil      : 0.8827 s
+time hourly stats : 0.0906 s
+time output (I/O) : 0.0206 s
+TOTAL wall time   : 1.0204 s
+throughput        : 313.20 Mupdates/s (stencil only)
+member0 final field: sum=838699.3753  L2=9861.598692  min=0.623238  max=212.544  hash=40e6f67a1024736e

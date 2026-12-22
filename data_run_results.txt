@@ -1,0 +1,61 @@
+=== serial on instructor dataset, 12/21/2026 21:34:33 ===
+--- run 1 (16 members) ---
+SmogCast serial | dataset SmogCast_Dataset (64x64, dx=1875.0 m) | 16 members | 48 h | steps/h=15 dt=240.000 s | total steps=720
+cell updates      : 4.719e+007
+time read dataset : 0.4654 s
+time setup/input  : 0.4797 s
+time boundary     : 0.0018 s
+time stencil      : 0.3323 s
+time hourly stats : 0.0605 s
+time output (I/O) : 0.1165 s
+TOTAL wall time   : 0.9919 s
+throughput        : 142.00 Mupdates/s (stencil only)
+member0 final field: sum=114754.5458  L2=1818.109859  min=20.9668  max=40.2284  hash=dcbc3cd4876a0128
+--- run 2 (16 members) ---
+SmogCast serial | dataset SmogCast_Dataset (64x64, dx=1875.0 m) | 16 members | 48 h | steps/h=15 dt=240.000 s | total steps=720
+cell updates      : 4.719e+007
+time read dataset : 0.4089 s
+time setup/input  : 0.4204 s
+time boundary     : 0.0015 s
+time stencil      : 0.3006 s
+time hourly stats : 0.0551 s
+time output (I/O) : 0.1035 s
+TOTAL wall time   : 0.8820 s
+throughput        : 156.99 Mupdates/s (stencil only)
+member0 final field: sum=114754.5458  L2=1818.109859  min=20.9668  max=40.2284  hash=dcbc3cd4876a0128
+--- run 3 (16 members) ---
+SmogCast serial | dataset SmogCast_Dataset (64x64, dx=1875.0 m) | 16 members | 48 h | steps/h=15 dt=240.000 s | total steps=720
+cell updates      : 4.719e+007
+time read dataset : 0.3997 s
+time setup/input  : 0.4112 s
+time boundary     : 0.0015 s
+time stencil      : 0.2999 s
+time hourly stats : 0.0547 s
+time output (I/O) : 0.1032 s
+TOTAL wall time   : 0.8716 s
+throughput        : 157.35 Mupdates/s (stencil only)
+member0 final field: sum=114754.5458  L2=1818.109859  min=20.9668  max=40.2284  hash=dcbc3cd4876a0128
+--- run 4 (16 members) ---
+SmogCast serial | dataset SmogCast_Dataset (64x64, dx=1875.0 m) | 16 members | 48 h | steps/h=15 dt=240.000 s | total steps=720
+cell updates      : 4.719e+007
+time read dataset : 0.4011 s
+time setup/input  : 0.4132 s
+time boundary     : 0.0016 s
+time stencil      : 0.3008 s
+time hourly stats : 0.0551 s
+time output (I/O) : 0.1020 s
+TOTAL wall time   : 0.8737 s
+throughput        : 156.87 Mupdates/s (stencil only)
+member0 final field: sum=114754.5458  L2=1818.109859  min=20.9668  max=40.2284  hash=dcbc3cd4876a0128
+--- run 5 (16 members) ---
+SmogCast serial | dataset SmogCast_Dataset (64x64, dx=1875.0 m) | 16 members | 48 h | steps/h=15 dt=240.000 s | total steps=720
+cell updates      : 4.719e+007
+time read dataset : 0.4050 s
+time setup/input  : 0.4174 s
+time boundary     : 0.0016 s
+time stencil      : 0.3104 s
+time hourly stats : 0.0574 s
+time output (I/O) : 0.1444 s
+TOTAL wall time   : 0.9322 s
+throughput        : 152.03 Mupdates/s (stencil only)
+member0 final field: sum=114754.5458  L2=1818.109859  min=20.9668  max=40.2284  hash=dcbc3cd4876a0128

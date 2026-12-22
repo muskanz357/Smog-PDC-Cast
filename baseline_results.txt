@@ -1,0 +1,74 @@
+=== SmogCast serial baseline measurements ===
+date      : 12/20/2026 14:22:07
+--- hardware ---
+CPU          : 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+cores        : 4 physical, 8 logical
+RAM          : 15.7 GB
+GPU          : Intel(R) Iris(R) Xe Graphics
+OS           : Microsoft Windows 11 Pro
+--- compiler ---
+g++.exe (MinGW.org GCC-6.3.0-1) 6.3.0
+compile command: g++ -O2 -std=c++14 -ffp-contract=off -Wall -Wextra serial.cpp -o serial
+--- self test ---
+[PASS] T0 time steps per tier = 1200/5232/15360/38400  
+[PASS] T1 mass conservation (no wind/decay/emission)  relative mass drift = 1.71e-017 (limit 1e-12)
+[PASS] T2 diffusion vs analytic Gaussian  centre value 18.7774 vs analytic 18.7970, rel error 1.04e-003 (limit 1e-2)
+[PASS] T3 upwind advection transports mass at wind speed  shift 10000.000 m vs u*t = 10000.000 m, rel error 1.09e-014 (limit 1e-9)
+[PASS] T4 tier S 48 h: finite and non-negative  min = 0.6232, max = 212.54 ug/m3
+[PASS] T5 determinism: two runs give identical output  hash 17bb00050e464c7b
+
+ALL SELF-TESTS PASSED (0 failed)
+
+=== tier S, 16 members, 48 h, 5 runs ===
+run 1: total=2.1988s stencil=1.8445s stats=0.1438s
+run 2: total=2.2677s stencil=1.8994s stats=0.1468s
+run 3: total=2.208s stencil=1.8495s stats=0.1458s
+run 4: total=2.215s stencil=1.8536s stats=0.1469s
+run 5: total=2.2572s stencil=1.8907s stats=0.1496s
+tier S TOTAL: min=2.1988 s  mean=2.2293 s  std=0.0310 s
+--- breakdown of last run ---
+SmogCast serial | tier S (120x120, dx=1000 m) | 16 members | 48 h | steps/h=25 dt=144.000 s | total steps=1200
+cell updates      : 2.765e+008
+time setup/input  : 0.0589 s
+time boundary     : 0.0077 s
+time stencil      : 1.8907 s
+time hourly stats : 0.1496 s
+time output (I/O) : 0.1480 s
+TOTAL wall time   : 2.2572 s
+throughput        : 146.23 Mupdates/s (stencil only)
+member0 final field: sum=838699.3753  L2=9861.598692  min=0.623238  max=212.544  hash=17bb00050e464c7b
+
+=== tier M, 2 members, 48 h, 5 runs ===
+run 1: total=21.7964s stencil=21.0232s stats=0.2505s
+run 2: total=20.7198s stencil=19.8874s stats=0.2448s
+run 3: total=18.5056s stencil=17.7729s stats=0.2112s
+run 4: total=18.243s stencil=17.527s stats=0.2076s
+run 5: total=18.6146s stencil=17.8928s stats=0.2132s
+tier M TOTAL: min=18.2430 s  mean=19.5759 s  std=1.5879 s
+--- breakdown of last run ---
+SmogCast serial | tier M (480x480, dx=250 m) | 2 members | 48 h | steps/h=109 dt=33.028 s | total steps=5232
+cell updates      : 2.411e+009
+time setup/input  : 0.3768 s
+time boundary     : 0.0527 s
+time stencil      : 17.8928 s
+time hourly stats : 0.2132 s
+time output (I/O) : 0.0727 s
+TOTAL wall time   : 18.6146 s
+throughput        : 134.74 Mupdates/s (stencil only)
+member0 final field: sum=13436440.6  L2=39764.87881  min=0.494824  max=213.772  hash=15636f4c768d4fe7
+
+=== tier L, 1 members, 48 h, 2 runs ===
+run 1: total=163.8809s stencil=161.0158s stats=0.5711s
+run 2: total=155.9535s stencil=153.0878s stats=0.5579s
+tier L TOTAL: min=155.9535 s  mean=159.9172 s  std=5.6055 s
+--- breakdown of last run ---
+SmogCast serial | tier L (1200x1200, dx=100 m) | 1 members | 48 h | steps/h=320 dt=11.250 s | total steps=15360
+cell updates      : 2.212e+010
+time setup/input  : 1.9701 s
+time boundary     : 0.2433 s
+time stencil      : 153.0878 s
+time hourly stats : 0.5579 s
+time output (I/O) : 0.0678 s
+TOTAL wall time   : 155.9535 s
+throughput        : 144.48 Mupdates/s (stencil only)
+member0 final field: sum=83997283.81  L2=99588.03179  min=0.469383  max=213.772  hash=894cb2ad7cd96981
